@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3ºA - Óculos VisiON</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f5f5f5; }
+    header { background: #1c3d5a; color: white; padding: 25px; text-align: center; }
+    section { padding: 25px; max-width: 900px; margin: auto; }
+    .card { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    h1, h2 { margin-top: 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>3ºA - Projeto VisiON</h1>
+    <p>Óculos Assistivo para Deficientes Visuais: como funciona?</p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>Óculos Assistivo para Deficientes Visuais: como funciona?</h2>
+      <p>Imagine um óculos inteligente criado para <strong>aumentar a autonomia</strong> de pessoas com deficiência visual — tanto <strong>cegueira total</strong> quanto <strong>daltonismo</strong>. Esse dispositivo combina sensores, inteligência artificial e feedback auditivo para transformar o ambiente em <strong>informações acessíveis</strong>.</p>
+
+      <h3>1. Detecção de obstáculos</h3>
+      <p>O óculos usa sensores para identificar obstáculos, como paredes, postes, pessoas ou degraus. Quando algo é detectado, ele emite um <strong>alerta sonoro</strong> ou uma <strong>vibração</strong>, permitindo uma locomoção mais segura e evitando acidentes.</p>
+
+      <h3>2. Identificação de cores</h3>
+      <p>Para pessoas daltônicas ou com baixa visão, a câmera do óculos analisa cores de objetos e roupas e informa em áudio descrições como  <span style="color: red;">RED(Vermelho)</span>,  <span style="color: blue;">BLUE(Azul)</span>, <span style="color: green;">GREEN(VERDE)</span>”</p>. Isso facilita tarefas cotidianas como escolher roupas e identificar sinais visuais.</p>
+
+      <h3>3. Interface por áudio</h3>
+      <p>O óculos traduz o ambiente em informações sonoras, como:<br>
+      “Object” (objeto) e  <span style="color: yellow;">"Yellow"</span> para quando o objeto for amarelo.
+ 
+      <h2>Relação com as ODS</h2>
+      <p>Essa tecnologia apoia metas globais como as Objetivos de Desenvolvimento Sustentável (ODS)</p>
+<h3>ODS 3 – Saúde e Bem-estar</h3>
+
+<p>Promove segurança, prevenção de acidentes e maior qualidade de vida para pessoas com deficiência visual.</p>
+
+<h3>ODS 4 – Educação de Qualidade</h3>
+
+<p>Com mais autonomia, o usuário consegue se movimentar com mais liberdade no ambiente escolar e acessar materiais que dependem de cores ou sinais visuais.</p>
+
+<h3> ODS 8 – Trabalho Decente e Crescimento Econômico</h3>
+
+<p>A acessibilidade permite que mais pessoas com deficiência visual possam trabalhar com independência e segurança, ampliando oportunidades no mercado.</p>
+
+<h3>ODS 9 – Indústria, Inovação e Infraestrutura</h3>
+
+<p>Estimula o desenvolvimento de tecnologias assistivas brasileiras, inovação, pesquisa e inclusão digital.</p>
+
+<h3> ODS 10 – Redução das Desigualdades</h3>
+
+<p>A tecnologia inclusiva reduz barreiras sociais e garante que pessoas com deficiência tenham direitos iguais no dia a dia.</p>
+
+<h3>ODS 11 – Cidades e Comunidades Sustentáveis</h3>
+
+<p>Cidades só são sustentáveis quando são acessíveis. O óculos contribui para uma mobilidade urbana mais segura e justa.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <h2>Por que esse óculos é importante?</h2>
+      <p>Ele proporciona autonomia, segurança, inclusão social e acesso a estudos e trabalho — ajudando a construir um mundo mais justo e acessível.</p>
+
+	<h2>Quer saber mais sobre o óculos VisiON?</h2>
+      <p>Siga a gente no instagram @terceiraoocfo</p>
+    </div>
+  </section>
+</body>
+</html># Simple workflow for deploying static content to GitHub Pages
